@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import PropertiesPageClient from "./PropertiesPageClient";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: "Low Budget Plots & Villas for Sale in Hosur",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 export default function PropertiesPage() {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {

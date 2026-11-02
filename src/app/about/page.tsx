@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import AboutPageClient from "./AboutPageClient";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: "About Sarvam Builders & Realtors - Vision, Mission & Founder Anand Prabhu",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {

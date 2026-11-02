@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import ContactPageClient from "./ContactPageClient";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: "Contact Sarvam Real Estate Hosur - Free Site Visit",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {

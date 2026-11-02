@@ -1,8 +1,9 @@
 import { MetadataRoute } from 'next';
 import { getAllProperties, getAllProjects } from '@/lib/dataStore';
+import { getBaseUrl } from '@/lib/siteConfig';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     // Fetch dynamic data
     let properties: any[] = [];

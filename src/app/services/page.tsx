@@ -2,6 +2,7 @@ import { Landmark, Hammer, Droplets, Sofa, PenTool } from "lucide-react";
 import { Metadata } from "next";
 
 import { PageBanner } from "@/components/PageBanner";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: "Real Estate Services in Hosur - Home Loans, Construction & Design",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 };
 
 export default function ServicesPage() {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {

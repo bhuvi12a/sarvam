@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageBanner } from "@/components/PageBanner";
 import { getAllProjects } from "@/lib/dataStore";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: "Gated Community Villa Projects in Hosur",
@@ -42,7 +43,7 @@ export default async function ProjectsPage() {
         console.error("Failed to fetch projects", error);
     }
 
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {
@@ -140,4 +141,3 @@ export default async function ProjectsPage() {
         </main>
     );
 }
-

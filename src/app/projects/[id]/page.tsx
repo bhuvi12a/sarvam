@@ -6,6 +6,7 @@ import { MapPin, Phone, MessageSquare, ArrowLeft, Share2, Heart, CheckCircle2, C
 import Link from 'next/link';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
 import { ImageSlider } from '@/components/ImageSlider';
+import { getBaseUrl } from '@/lib/siteConfig';
 
 interface Props {
     params: Promise<{ id: string }>;
@@ -66,7 +67,7 @@ export default async function ProjectDetailPage({ params }: Props) {
         notFound();
     }
 
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {

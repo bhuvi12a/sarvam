@@ -2,14 +2,12 @@ import type { Metadata, Viewport } from 'next';
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { ClientLayout } from "@/components/ClientLayout";
+import { getBaseUrl } from "@/lib/siteConfig";
 
 const outfit = Outfit({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_BASE_URL ||
-    (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')
-  ),
+  metadataBase: new URL(getBaseUrl()),
   title: {
     default: 'Sarvam Real Estate - Low Budget Plots & Villas for Sale in Hosur',
     template: '%s | Sarvam Real Estate Hosur',
@@ -140,6 +138,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const baseUrl = getBaseUrl();
+
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -162,14 +162,14 @@ export default function RootLayout({
               {
                 '@context': 'https://schema.org',
                 '@type': 'RealEstateAgent',
-                '@id': `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/#organization`,
+                '@id': `${baseUrl}/#organization`,
                 name: 'Sarvam Real Estate',
                 image: [
-                  `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/logo.png`,
-                  `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/og-image.jpg`
+                  `${baseUrl}/logo.png`,
+                  `${baseUrl}/og-image.jpg`
                 ],
-                url: process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000'),
-                logo: `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/logo.png`,
+                url: baseUrl,
+                logo: `${baseUrl}/logo.png`,
                 description: 'Leading real estate agency in Hosur & Krishnagiri specializing in low budget plots, luxury 2BHK/3BHK villas, and commercial land sales. Founded by Anand Prabhu with 18+ years of industry leadership.',
                 founder: {
                   '@type': 'Person',
@@ -213,18 +213,18 @@ export default function RootLayout({
               {
                 '@context': 'https://schema.org',
                 '@type': 'WebSite',
-                '@id': `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/#website`,
-                url: process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000'),
+                '@id': `${baseUrl}/#website`,
+                url: baseUrl,
                 name: 'Sarvam Real Estate',
                 description: 'Low Budget Plots & Luxury Villas for Sale in Hosur',
                 publisher: {
-                  '@id': `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/#organization`
+                  '@id': `${baseUrl}/#organization`
                 },
                 potentialAction: {
                   '@type': 'SearchAction',
                   target: {
                     '@type': 'EntryPoint',
-                    urlTemplate: `${process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000')}/properties?search={search_term_string}`
+                    urlTemplate: `${baseUrl}/properties?search={search_term_string}`
                   },
                   'query-input': 'required name=search_term_string'
                 }

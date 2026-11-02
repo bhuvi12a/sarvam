@@ -6,6 +6,8 @@ import { Bed, Bath, Maximize, MapPin, Phone, MessageSquare, ArrowLeft, Share2, H
 import Link from 'next/link';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
 
+import { getBaseUrl } from '@/lib/siteConfig';
+
 interface Props {
     params: Promise<{ id: string }>;
 }
@@ -130,7 +132,7 @@ export default async function PropertyDetailPage({ params }: Props) {
         );
     }
 
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || (process.env.NODE_ENV === 'production' ? 'https://sarvambuilders.com' : 'http://localhost:3000');
+    const baseUrl = getBaseUrl();
 
     const jsonLd = [
         {
