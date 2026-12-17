@@ -1,4 +1,4 @@
-﻿import type { Metadata, Viewport } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { ClientLayout } from "@/components/ClientLayout";
@@ -181,7 +181,7 @@ export default function RootLayout({
                 email: 'info@sarvambuilders.com',
                 address: {
                   '@type': 'PostalAddress',
-                  streetAddress: 'Pattalamman Nagar, Rayakottai Road',
+                  streetAddress: '3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road',
                   addressLocality: 'Hosur',
                   addressRegion: 'Tamil Nadu',
                   postalCode: '635109',

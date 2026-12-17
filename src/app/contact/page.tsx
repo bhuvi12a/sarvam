@@ -38,7 +38,7 @@ export default function ContactPage() {
                 'email': 'info@sarvambuilders.com',
                 'address': {
                     '@type': 'PostalAddress',
-                    'streetAddress': 'Pattalamman Nagar, Rayakottai Road',
+                    'streetAddress': '3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road',
                     'addressLocality': 'Hosur',
                     'addressRegion': 'Tamil Nadu',
                     'postalCode': '635109',

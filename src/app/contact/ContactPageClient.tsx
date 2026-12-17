@@ -69,7 +69,7 @@ export default function ContactPageClient() {
                                     </div>
                                     <div>
                                         <h3 className="font-semibold text-gray-900 mb-1">Visit Us</h3>
-                                        <p className="text-gray-600">Pattalamman Nagar, Rayakottai Road<br />Hosur, Tamil Nadu 635109</p>
+                                        <p className="text-gray-600">3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road<br />Hosur, Tamil Nadu 635109</p>
                                     </div>
                                 </div>
 
@@ -183,7 +183,7 @@ export default function ContactPageClient() {
                     <div className="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                         <div>
                             <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Find Us on Google Maps</h2>
-                            <p className="text-sm text-gray-500 dark:text-zinc-400 mt-1">Conveniently located at Pattalamman Nagar, Rayakottai Road, Hosur</p>
+                            <p className="text-sm text-gray-500 dark:text-zinc-400 mt-1">Conveniently located at 3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road, Hosur</p>
                         </div>
                         <a 
                             href="https://www.google.com/maps/search/?api=1&query=Sarvam+Builders+Realtors+Hosur" 

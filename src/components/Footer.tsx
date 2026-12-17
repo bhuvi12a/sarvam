@@ -56,7 +56,7 @@ export function Footer() {
                         <ul className="space-y-4">
                             <li className="flex items-start gap-3 text-zinc-500 dark:text-zinc-400 text-sm">
                                 <MapPin className="h-5 w-5 shrink-0" />
-                                <span>Pattalamman Nagar, Rayakottai Road Hosur TamilNadu 635109</span>
+                                <span>3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road, Hosur 635109</span>
                             </li>
                             <li className="flex items-center gap-3 text-zinc-500 dark:text-zinc-400 text-sm">
                                 <Phone className="h-5 w-5 shrink-0" />

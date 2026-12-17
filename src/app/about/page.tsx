@@ -1,4 +1,4 @@
-﻿import { Metadata } from "next";
+import { Metadata } from "next";
 import AboutPageClient from "./AboutPageClient";
 import { getBaseUrl } from "@/lib/siteConfig";
 
@@ -60,7 +60,7 @@ export default function AboutPage() {
                 },
                 'address': {
                     '@type': 'PostalAddress',
-                    'streetAddress': 'Pattalamman Nagar, Rayakottai Road',
+                    'streetAddress': '3-a/7c-7, Teachers Colony, 4th Street, Bagalur Road',
                     'addressLocality': 'Hosur',
                     'addressRegion': 'Tamil Nadu',
                     'postalCode': '635109',
