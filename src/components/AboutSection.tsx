@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Shield, Star, Users, Briefcase, Award, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
@@ -8,7 +8,7 @@ const FEATURES = [
     {
         icon: Shield,
         title: "18+ Years of Trust",
-        description: "Over 18 years of ethical leadership under Founder & CEO Anand Prabhu, delivering verified properties."
+        description: "Over 18 years of ethical leadership under Founder & CEO Ananth Prabhu, delivering verified properties."
     },
     {
         icon: Star,
@@ -51,7 +51,7 @@ export function AboutSection() {
                             <div className="absolute top-6 left-6 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md px-4 py-2.5 rounded-full shadow-lg border border-zinc-200/50 dark:border-zinc-800 flex items-center gap-2.5">
                                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
                                 <span className="text-xs font-semibold text-zinc-800 dark:text-zinc-200 tracking-wide">
-                                    Led by Founder & CEO Anand Prabhu
+                                    Led by Founder & CEO Ananth Prabhu
                                 </span>
                             </div>
                         </div>
@@ -94,7 +94,7 @@ export function AboutSection() {
                             transition={{ delay: 0.1 }}
                             className="text-lg text-gray-600 dark:text-gray-400 mb-8 leading-relaxed"
                         >
-                            Founded by real estate pioneer <strong>Anand Prabhu</strong>, Sarvam Builders & Realtors has established an 18+ year benchmark of excellence in DTCP-approved layouts, low-budget plots, and custom luxury villas across Hosur.
+                            Founded by real estate pioneer <strong>Ananth Prabhu</strong>, Sarvam Builders & Realtors has established an 18+ year benchmark of excellence in DTCP-approved layouts, low-budget plots, and custom luxury villas across Hosur.
                         </motion.p>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -116,7 +116,7 @@ export function AboutSection() {
                                     AP
                                 </div>
                                 <div>
-                                    <h4 className="text-sm font-bold text-gray-900 dark:text-white">Anand Prabhu</h4>
+                                    <h4 className="text-sm font-bold text-gray-900 dark:text-white">Ananth Prabhu</h4>
                                     <p className="text-xs text-gray-500 dark:text-gray-400">Founder & CEO • 18+ Years Experience</p>
                                 </div>
                             </div>

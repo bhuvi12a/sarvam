@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+﻿import type { Metadata, Viewport } from 'next';
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { ClientLayout } from "@/components/ClientLayout";
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: 'Sarvam Real Estate - Low Budget Plots & Villas for Sale in Hosur',
     template: '%s | Sarvam Real Estate Hosur',
   },
-  description: 'Sarvam Real Estate is the premier agency for premium & low budget plots in Hosur. Discover luxury 2BHK/3BHK villas, residential plots, and commercial lands in Hosur & Krishnagiri. Trusted builders with 18+ years of excellence founded by Anand Prabhu.',
+  description: 'Sarvam Real Estate is the premier agency for premium & low budget plots in Hosur. Discover luxury 2BHK/3BHK villas, residential plots, and commercial lands in Hosur & Krishnagiri. Trusted builders with 18+ years of excellence founded by Ananth Prabhu.',
   keywords: [
     '2bhk villas in hosur',
     '3bhk villas in hosur',
@@ -170,10 +170,10 @@ export default function RootLayout({
                 ],
                 url: baseUrl,
                 logo: `${baseUrl}/logo.png`,
-                description: 'Leading real estate agency in Hosur & Krishnagiri specializing in low budget plots, luxury 2BHK/3BHK villas, and commercial land sales. Founded by Anand Prabhu with 18+ years of industry leadership.',
+                description: 'Leading real estate agency in Hosur & Krishnagiri specializing in low budget plots, luxury 2BHK/3BHK villas, and commercial land sales. Founded by Ananth Prabhu with 18+ years of industry leadership.',
                 founder: {
                   '@type': 'Person',
-                  name: 'Anand Prabhu',
+                  name: 'Ananth Prabhu',
                   jobTitle: 'Founder & CEO',
                   description: 'Founder & CEO of Sarvam Builders & Realtors with 18+ years in real estate development and construction.'
                 },

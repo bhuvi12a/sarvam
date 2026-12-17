@@ -56,8 +56,8 @@ export function PromoPopup() {
                             title="Call Sarvam Builders"
                         >
                             <Image
-                                src="/prestigious-imperial-poster.jpg"
-                                alt="Prestigious Imperial Special Offer"
+                                src="/upcoming-project-poster.jpg"
+                                alt="Upcoming New Project - Bagalur Road, Hosur"
                                 width={800}
                                 height={600}
                                 sizes="(max-w-480px) 100vw, 480px"

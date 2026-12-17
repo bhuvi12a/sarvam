@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { motion } from "framer-motion";
 import Image from "next/image";
@@ -137,7 +137,7 @@ export default function AboutPageClient() {
                                         </div>
 
                                         <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-                                            Anand Prabhu
+                                            Ananth Prabhu
                                         </h3>
                                         <p className="text-primary font-semibold text-sm mt-1">
                                             Founder & Chief Executive Officer
@@ -188,7 +188,7 @@ export default function AboutPageClient() {
                                 18+ Years in the Field
                             </div>
                             <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-6 leading-tight">
-                                Anand Prabhu
+                                Ananth Prabhu
                                 <span className="block text-lg sm:text-xl font-normal text-gray-500 dark:text-gray-400 mt-1">
                                     Founder & Chief Executive Officer
                                 </span>
@@ -196,13 +196,13 @@ export default function AboutPageClient() {
 
                             <div className="space-y-4 text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
                                 <p>
-                                    With over <strong>18 years of specialized experience</strong> in land aggregation, DTCP master layout planning, and residential villa construction, <strong>Anand Prabhu</strong> founded <strong>Sarvam Builders & Realtors</strong> to bring true transparency, legal security, and uncompromising quality to homebuyers in Hosur and across South India.
+                                    With over <strong>18 years of specialized experience</strong> in land aggregation, DTCP master layout planning, and residential villa construction, <strong>Ananth Prabhu</strong> founded <strong>Sarvam Builders & Realtors</strong> to bring true transparency, legal security, and uncompromising quality to homebuyers in Hosur and across South India.
                                 </p>
                                 <p>
                                     Under his visionary leadership, Sarvam has transitioned from a boutique real estate firm into one of Hosur&apos;s most trusted and sought-after property developers. His hands-on approach ensures that every project—from affordable DTCP plots to bespoke luxury gated villas—undergoes rigorous title verification and meets world-class construction standards.
                                 </p>
                                 <p>
-                                    A staunch advocate for ethical real estate practices, Anand Prabhu has personally guided hundreds of working professionals, NRIs, and local families in making secure, high-yield land and home investments.
+                                    A staunch advocate for ethical real estate practices, Ananth Prabhu has personally guided hundreds of working professionals, NRIs, and local families in making secure, high-yield land and home investments.
                                 </p>
                             </div>
 
@@ -213,7 +213,7 @@ export default function AboutPageClient() {
                                     &ldquo;Real estate is not just about transactions and land; it is about building dreams, securing generations, and honoring lifetime savings with unwavering trust. For over 18 years, our foundation has stood on three pillars: absolute transparency, legal integrity, and unyielding quality.&rdquo;
                                 </p>
                                 <div className="mt-4 text-sm font-bold text-gray-900 dark:text-white">
-                                    — Anand Prabhu, <span className="text-primary font-semibold">Founder & CEO</span>
+                                    — Ananth Prabhu, <span className="text-primary font-semibold">Founder & CEO</span>
                                 </div>
                             </div>
 
@@ -246,7 +246,7 @@ export default function AboutPageClient() {
                                     <ArrowRight className="w-4 h-4" />
                                 </Link>
                                 <a
-                                    href="https://wa.me/919940066449?text=Hello%20Anand%20Prabhu%20Sir,%20I%20would%20like%20to%20know%20more%20about%20Sarvam%20properties%20in%20Hosur"
+                                    href="https://wa.me/919940066449?text=Hello%20Ananth%20Prabhu%20Sir,%20I%20would%20like%20to%20know%20more%20about%20Sarvam%20properties%20in%20Hosur"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-gray-900 dark:text-white font-semibold transition-colors border border-zinc-200 dark:border-zinc-700"
@@ -503,7 +503,7 @@ export default function AboutPageClient() {
                     <div className="rounded-3xl bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 text-white p-8 sm:p-12 md:p-16 relative overflow-hidden shadow-2xl border border-zinc-700">
                         <div className="max-w-2xl relative z-10">
                             <span className="text-primary font-bold text-xs uppercase tracking-wider">
-                                Direct Guidance from Anand Prabhu & Team
+                                Direct Guidance from Ananth Prabhu & Team
                             </span>
                             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mt-3 mb-6">
                                 Start Your Property Journey with Complete Confidence
